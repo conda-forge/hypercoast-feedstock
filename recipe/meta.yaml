@@ -1,5 +1,5 @@
 {% set name = "hypercoast" %}
-{% set version = "0.28.1" %}
+{% set version = "0.29.0" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/hypercoast-{{ version }}.tar.gz
-  sha256: 9a2b1c52a5fe6836ccf4f1b3bda75fcc1c789483584d33a85365a470e04b74fc
+  sha256: 9492ca6435afa9429bafe969e058f89c47579c077aea4b6c436ca2c5444f09d5
 
 build:
   noarch: python
